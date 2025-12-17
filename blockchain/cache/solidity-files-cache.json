@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\PERSONAL\\.gemini\\antigravity\\scratch\\healthcare_blockchain\\blockchain\\contracts\\HealthcareRecords.sol": {
+      "lastModificationDate": 1765908721424,
+      "contentHash": "ed4cc5f8395b84bf6dc40378fdcb666b",
+      "sourceName": "contracts/HealthcareRecords.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.28"
+      ],
+      "artifacts": [
+        "HealthcareRecords"
+      ]
+    }
+  }
+}
